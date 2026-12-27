@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zaksbraingames.app/sitemap.xml
+Sitemap: https://zaksbraingames.com/sitemap.xml
